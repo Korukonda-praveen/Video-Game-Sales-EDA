@@ -155,7 +155,6 @@ Through this project, I strengthened my practical knowledge of:
 
 **Korukonda Praveen**
 
-B.Sc. Artificial Intelligence | Aspiring Data Analyst
 
 - GitHub: https://github.com/Korukonda-praveen
 - Project Repository: https://github.com/Korukonda-praveen/Video-Game-Sales-EDA
