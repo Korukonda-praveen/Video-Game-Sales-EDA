@@ -102,7 +102,7 @@ Video-Game-Sales-EDA/
 │
 ├── Video_Game_Sales_EDA.ipynb
 ├── cleaned_dataset.csv
-├── EDA_Report.html
+├──sweetviz_report.html
 ├── Global_Sales_EDA_Report.html
 └── README.md
 ```
